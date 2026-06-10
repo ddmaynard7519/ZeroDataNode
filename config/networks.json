@@ -1,0 +1,36 @@
+{
+  "polkadot": {
+    "testnet": {
+      "name": "Westend",
+      "rpc": "wss://westend-rpc.polkadot.io",
+      "explorer": "https://westend.subscan.io/",
+      "chainId": "westend"
+    },
+    "mainnet": {
+      "name": "Polkadot",
+      "rpc": "wss://rpc.polkadot.io",
+      "explorer": "https://polkadot.subscan.io/",
+      "chainId": "polkadot"
+    }
+  },
+  "polygon": {
+    "testnet": {
+      "name": "Mumbai",
+      "rpc": "https://rpc-mumbai.maticvigil.com",
+      "explorer": "https://mumbai.polygonscan.com",
+      "chainId": 80001
+    },
+    "mainnet": {
+      "name": "Polygon",
+      "rpc": "https://polygon-rpc.com",
+      "explorer": "https://polygonscan.com",
+      "chainId": 137
+    }
+  },
+  "bridge": {
+    "validators": 5,
+    "threshold": 3,
+    "fee_percentage": 0.1,
+    "max_transfer_per_hour": 1000000
+  }
+}
