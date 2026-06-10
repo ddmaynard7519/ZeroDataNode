@@ -1,0 +1,16 @@
+[package]
+name = "zdn_staking"
+version = "0.1.0"
+authors = ["ZDN Team"]
+edition = "2021"
+
+[dependencies]
+ink = { version = "5.0", default-features = false, features = ["std"] }
+scale = { version = "3.2", default-features = false, features = ["derive"] }
+scale_info = { version = "2.6", default-features = false, features = ["derive"] }
+
+[dev-dependencies]
+ink_e2e = "5.0"
+
+[lib]
+crate-type = ["cdylib"]
